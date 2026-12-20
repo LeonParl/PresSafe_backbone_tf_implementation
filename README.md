@@ -1,6 +1,18 @@
 <h1 align="center">PresSafe TF Implementation</h1>
 <h2 align="center">PresSafe: Barometer-Based On-Screen Pressure-Assisted Implicit Authentication for Smartphones</h2>
 
+<p align="center">
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-Noncommercial%20Research-blue.svg" alt="License: Noncommercial Research">
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/Commercial%20Use-Permission%20Required-orange.svg" alt="Commercial Use: Permission Required">
+  </a>
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/NO-CLAUDE-critical.svg" alt="NO CLAUDE">
+  </a>
+</p>
+
 > unlike many works that use PyTorch as their backend, this project is implemented using TensorFlow 2.x. <br>
 > the contributor of the code: 
 > [Muyan Yao](https://github.com/LeonParl) 
@@ -56,3 +68,57 @@ Have a nice day!
 
 
 
+---
+
+## Copyright & License
+
+Copyright © 2023 Muyan Yao. All rights reserved except as
+expressly granted under the terms of this license.
+
+This project is released under the
+[Noncommercial Research License + No Claude v1.0](./LICENSE).
+
+- **Academic Research** — Permitted for non-commercial purposes.
+- **Personal Research** — Permitted for non-commercial purposes.
+- **Citation** — Citation of our original paper is strongly
+  encouraged but is not a condition of use.
+- **Commercial Use** — Strictly prohibited without prior express
+  written permission from the copyright holder.
+
+For commercial licensing and other permission requests, please
+contact [Muyan Yao](mailto:muyanyao@ieee.org).
+
+## NO CLAUDE
+
+> [!CAUTION]
+> **NO CLAUDE — ALL RIGHTS EXPRESSLY RESERVED**
+>
+> No part of this repository may be accessed, processed, reproduced,
+> analyzed, or otherwise utilized by, through, or for Claude,
+> directly or indirectly, for any purpose whatsoever.
+>
+> This prohibition applies to all versions of Claude, Claude Code,
+> associated APIs, autonomous agents, crawlers, third-party
+> integrations, and any future or successor systems.
+>
+> No rights are granted to Anthropic, PBC, its affiliates,
+> successors, or any party acting on their behalf.
+
+This restriction includes, without limitation:
+
+- Automated crawling, scraping, indexing, caching, and retrieval.
+- Code reading, interpretation, generation, review, and debugging.
+- Model training, fine-tuning, distillation, inference, and evaluation.
+- Submission of source code, documentation, screenshots, excerpts,
+  model weights, or derived materials to Claude.
+- Direct or indirect access through third-party tools and services.
+
+**No exception is granted for academic research, personal use,
+temporary access, read-only access, zero-data-retention policies,
+or otherwise authorized commercial use.**
+
+This restriction applies regardless of the amount of material
+involved, including a single line of code or any individual fragment.
+
+Please refer to the [LICENSE](./LICENSE) for the complete and
+governing terms.

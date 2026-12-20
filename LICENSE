@@ -1,0 +1,103 @@
+PresSafe | Noncommercial Research License + No Claude
+Version 1.0
+
+Copyright (c) 2023 Muyan Yao
+https://github.com/LeonParl/PresSafe_backbone_tf_implementation
+Muyan Yao (Licensor) <muyanyao@ieee.org>
+
+1. RESEARCH PERMISSION
+
+Subject to these terms, the Licensor grants you a free, worldwide,
+nonexclusive copyright license to access, study, copy, run, test and modify
+the Work solely for noncommercial academic research or noncommercial personal
+research. You may publish your research findings.
+
+The Work consists of the code, documentation, configurations, data and model
+files in this repository that the Licensor has authority to license.
+Third-party materials and the paper cited below remain subject to their own
+terms.
+
+For PresSafe, Section 3 also covers feature_extraction_backbone.7z and its
+contents. The research permission applies to the enclosed model when the
+Licensor provides access under this license. This license does not supply a
+key or authorize bypassing encryption.
+
+You may share original or modified copies with others for the same research
+purposes only. Keep this license and the copyright notices with all copies and
+substantial excerpts. Each recipient obtains permission directly under these
+terms. You may not sublicense the Work or remove its restrictions.
+
+2. COMMERCIAL USE REQUIRES PRIOR WRITTEN PERMISSION
+
+You must obtain express written permission from Muyan Yao before any
+commercial use. Permission covers only the uses specified in writing and does
+not waive Section 3.
+
+Commercial use means use aimed at commercial advantage or financial return. It
+includes internal research for product development, paid consulting, and using
+the Work to build, train, evaluate, improve or operate a commercial model,
+product or service, even if you never distribute the Work. Receiving a salary
+or research grant, or publishing in a commercial journal, does not by itself
+make research commercial.
+
+3. NO CLAUDE
+
+No rights are granted to Anthropic, PBC, its affiliates or successors, or
+anyone acting on their behalf. This license prohibits all direct and indirect
+access to or use of any part of the Work by, through or for Claude, for any
+purpose.
+
+"Claude" includes every past, present and future Claude model, service, API,
+agent, crawler and successor, regardless of name, host or operator. Examples
+include Claude Code, ClaudeBot, Claude-User, Claude-SearchBot and
+Claude-Agent, as well as Claude embedded in third-party tools.
+
+You must not let Claude access the Work or use the Work to develop, test or
+improve Claude. The following restrictions apply to every user.
+
+- Do not give Claude any file, snippet, screenshot, summary, embedding or
+  modified version of the Work. This also covers datasets, synthetic examples
+  and model weights derived from the Work.
+- Do not give Claude a link to fetch the Work or access to a workspace that
+  contains it.
+- Do not route these materials to Claude through another person, tool or
+  service.
+
+This prohibition covers reading, crawling, indexing, caching, retrieval,
+inference, code review, debugging, execution, training, fine-tuning,
+distillation, evaluation and every other use. It applies even to a single
+fragment, temporary or read-only access, private research and services that
+retain no data or perform no training.
+
+For all uses excluded by this section, the Licensor expressly reserves all
+rights to text and data mining, including under Article 4(3) of Directive (EU)
+2019/790 where applicable.
+
+4. RECOMMENDED CITATION
+
+If the Work contributes to your research, please cite the following paper.
+Citation is optional and is never a condition of this license.
+
+M. Yao, D. Tao, R. Gao, J. Wang, S. Helal and S. Mao, "PresSafe:
+Barometer-Based On-Screen Pressure-Assisted Implicit Authentication for
+Smartphones," IEEE Internet of Things Journal, vol. 10, no. 1, pp. 285–302,
+2023.
+https://doi.org/10.1109/JIOT.2022.3199657
+
+5. RESERVED RIGHTS AND TERMINATION
+
+The Licensor reserves all rights not expressly granted. No patent or trademark
+license is granted. This license leaves intact rights that cannot lawfully be
+excluded and any rights independently granted under GitHub's Terms of Service,
+solely within their existing scope.
+
+A breach automatically ends your permissions under this license. Other
+recipients who comply retain their permissions. If a provision is
+unenforceable, the remaining provisions continue to apply.
+
+6. DISCLAIMER
+
+To the fullest extent permitted by law, the Work is provided as is, without
+any express or implied warranty, including merchantability, fitness for a
+particular purpose or noninfringement. The authors and rights holders disclaim
+liability for any loss, damage or claim arising from the Work or its use.
